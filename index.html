@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0B0E14" />
+    <title>AI extreme • TradingView AI Agent</title>
+    <link rel="icon" href="logo.png" type="image/png" />
+    <link rel="stylesheet" href="./styles-adffcb4c8764a10e.css" integrity="sha384-s4K7eF5X88DNUczcwGWhAe9fb5qanWswkIXeOczEzqb6OqD7rdejeT/eCiv6HKVi"/>
+    
+    
+    
+    <script src="lightweight-charts.js"></script>
+    <script src="chart_bridge.js"></script>
+    
+<script type="module">
+import init, * as bindings from './ai-extreme-ui-58b5bf96664aa11f.js';
+
+const wasm = await init({ module_or_path: './ai-extreme-ui-e1c913983be327b0_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <link rel="modulepreload" href="./ai-extreme-ui-58b5bf96664aa11f.js" crossorigin="anonymous" integrity="sha384-mhG5UoUlO3KDYFdyQpa1vFPuTG69/rPkYAH/HCQ3wcBZu9QJJPCJknTHPibK0mJe"><link rel="preload" href="./ai-extreme-ui-e1c913983be327b0_bg.wasm" crossorigin="anonymous" integrity="sha384-PjmTzeJQqyBQoHvr6VJe8MFJl40DxzXYNQICwYSYGLDKKqbKgpR/+0oFSbxCpJso" as="fetch" type="application/wasm"></head>
+  <body></body>
+</html>
